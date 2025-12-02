@@ -1,0 +1,14 @@
+cassio
+langchain
+langchain-community
+langchainhub
+langchain-groq
+langgraph
+langchain-huggingface
+tiktoken
+chromadb
+huggingface_hub
+python-dotenv
+wikipedia
+arxiv
+pydantic
